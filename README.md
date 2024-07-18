@@ -1,3 +1,8 @@
+<!-- curated-import -->
+> **Curated import:** Originally created by [@fmaclen](https://github.com/fmaclen) in [fmaclen/hollama](https://github.com/fmaclen/hollama). Imported under the **MIT** license with the original commit history, license, and credits preserved.
+
+---
+
 # Hollama
 
 A minimal LLM chat app that runs _entirely_ in your browser.
